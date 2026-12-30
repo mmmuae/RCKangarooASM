@@ -449,14 +449,14 @@ __global__ void KernelC(const TKparams Kparams)
 
 ///////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 
-#define GX_0	0x59F2815B16F81798ull
-#define GX_1	0x029BFCDB2DCE28D9ull
-#define GX_2	0x55A06295CE870B07ull
-#define GX_3	0x79BE667EF9DCBBACull
-#define GY_0	0x9C47D08FFB10D4B8ull
-#define GY_1	0xFD17B448A6855419ull
-#define GY_2	0x5DA4FBFC0E1108A8ull
-#define GY_3	0x483ADA7726A3C465ull
+#define GX_0	0x0f1595370a03f3d4ull
+#define GX_1	0x5d0b0304195ba460ull
+#define GX_2	0x53b871f62bf7d965ull
+#define GX_3	0x497a0da3dc79d64cull
+#define GY_0	0x9133a057d4a2b067ull
+#define GY_1	0x7371c80d9806942bull
+#define GY_2	0x13964527740c54d9ull
+#define GY_3	0x4a963389487a0646ull
 
 __device__ __forceinline__ void AddPoints(u64* res_x, u64* res_y, u64* pnt1x, u64* pnt1y, u64* pnt2x, u64* pnt2y)
 {
